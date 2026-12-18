@@ -1,0 +1,11 @@
+BFS(Graph, start):
+1. Create an empty queue Q and an empty set Visited
+2. Add start to Visited and enqueue start into Q
+3. While Q is not empty:
+     a. v = dequeue(Q)
+     b. Process (print) v
+     c. For each neighbour n of v:
+          if n is not in Visited:
+              add n to Visited
+              enqueue n into Q
+4. Stop

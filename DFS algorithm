@@ -1,0 +1,15 @@
+DFS(Graph, start):                 (iterative)
+1. Create an empty stack S and an empty set Visited
+2. Push start onto S
+3. While S is not empty:
+     a. v = pop(S)
+     b. If v is not in Visited:
+          i.  Add v to Visited and process (print) v
+          ii. For each neighbour n of v:
+                 if n is not in Visited: push n onto S
+4. Stop
+
+DFS_Recursive(v):
+1. Mark v as visited and process v
+2. For each neighbour n of v:
+     if n is not visited: DFS_Recursive(n)
